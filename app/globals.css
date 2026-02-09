@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+  font-family: "Segoe UI", "Inter", system-ui, sans-serif;
+}
+
+.screen-card {
+  @apply rounded-3xl bg-white shadow-soft border border-slate-100;
+}
+
+.gradient-header {
+  background: linear-gradient(120deg, #e0f2fe, #fce7f3);
+}
+
+.timer-bar {
+  @apply h-2 rounded-full bg-slate-200 overflow-hidden;
+}
+
+.timer-bar span {
+  @apply block h-full bg-gradient-to-r from-sky-400 to-indigo-500 transition-all duration-1000;
+}
+
+.hover-lift {
+  @apply transition-transform duration-200 hover:-translate-y-1 hover:shadow-soft;
+}
